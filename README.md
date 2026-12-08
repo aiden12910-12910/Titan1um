@@ -34,3 +34,9 @@
 ## 部署
 
 这是一个纯静态项目。将所有文件推送到 GitHub 并在 Cloudflare Pages 中导入该仓库即可，无需任何构建步骤。
+
+## 访问地址
+
+- 主站（优先）：https://titan1um.plat1num.xyz.ci/
+- 主站备用：https://titan1um.plat1num.dpdns.org/
+- 镜像站：https://titan1um.plat1num-mirror.xyz.ci/
